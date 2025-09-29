@@ -1,0 +1,44 @@
+body {
+    background: #161a23;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#container {
+    background: #222a36;
+    padding: 32px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px #0008;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 16px 0;
+    border-radius: 6px;
+    border: 1px solid #444;
+    font-size: 1.1em;
+}
+
+button {
+    padding: 10px 24px;
+    font-size: 1.1em;
+    background: #09f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 24px;
+    font-size: 1.2em;
+}
